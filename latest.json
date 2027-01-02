@@ -1,8 +1,8 @@
 {
-    "versionCode": 25,
-    "versionName": "0.4.1",
+    "versionCode": 26,
+    "versionName": "0.4.2",
     "downloadUrl": "https://www.playkirin.com",
-    "releaseNotes": "Improved performance and compatibility with RPG Maker VX and VX Ace games, initial Pokémon SDK support, new graphics filters and screen size options, redesigned keyboard, and bug fixes.",
+    "releaseNotes": "Fixed startup errors on some devices and improved compatibility with Ruby scripts and secure connections for co-op play.",
     "required": false,
     "minSupportedVersionCode": 0
 }
